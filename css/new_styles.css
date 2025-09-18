@@ -1,0 +1,352 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #f9f4e9; /* Cream/paper background */
+    color: #000;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #555;
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin-bottom: 1rem;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.full-width {
+    width: 100%;
+    display: block;
+}
+
+/* Header Styles */
+header {
+    position: relative;
+    text-align: center;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid #000;
+}
+
+.banner img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+}
+
+.logo {
+    margin: 1.5rem auto;
+    max-width: 600px;
+}
+
+.site-title {
+    font-size: 3.5rem;
+    letter-spacing: 8px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    font-family: 'Courier New', Courier, monospace;
+    border-bottom: 2px solid #000;
+    padding-bottom: 0.5rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    margin: 1.5rem 0;
+    flex-wrap: wrap;
+    border-top: 1px solid #000;
+    border-bottom: 1px solid #000;
+    padding: 0.5rem 0;
+}
+
+nav li {
+    margin: 0 1rem;
+}
+
+nav a {
+    font-weight: bold;
+    font-size: 1rem;
+    color: black;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.buy-button a {
+    display: inline-block;
+    background-color: #000;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    border-radius: 0;
+    margin: 1rem 0;
+    font-size: 1rem;
+    text-transform: uppercase;
+    border: 2px solid #000;
+}
+
+.buy-button a:hover {
+    background-color: #fff;
+    color: #000;
+    border: 2px solid #000;
+}
+
+.token-address {
+    margin: 0.75rem 0;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    background-color: #fff;
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #000;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 1rem 0;
+}
+
+.icons img {
+    height: 30px;
+    width: auto;
+    filter: grayscale(100%);
+}
+
+/* Main Content Styles */
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+section {
+    margin-bottom: 3rem;
+    padding: 1.5rem;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid #000;
+}
+
+/* Tokenomics Section */
+.tokenomics-content {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.character-img {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.character-img img {
+    max-height: 250px;
+}
+
+.contract-address {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0.75rem 0;
+    font-size: 1rem;
+    background-color: #fff;
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border: 1px solid #000;
+    width: 100%;
+}
+
+/* How To Buy Section */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.step {
+    text-align: center;
+    padding: 0.75rem;
+    border: 1px solid #000;
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.step img {
+    max-height: 180px;
+    margin-bottom: 0.75rem;
+    border: 1px solid #000;
+}
+
+.step h3 {
+    color: #000;
+    border-bottom: 1px solid #000;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Memes Section */
+.memes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 0.75rem;
+}
+
+.memes-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #000;
+}
+
+/* Social Section */
+.social-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.social-content img {
+    max-height: 200px;
+    border: 1px solid #000;
+    padding: 0.5rem;
+    background-color: #fff;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.social-links a {
+    display: inline-block;
+    background-color: #000;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: 1px solid #000;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.social-links a:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Footer Styles */
+footer {
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    border-top: 2px solid #000;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 2rem;
+}
+
+.footer-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-social {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-social a {
+    color: #000;
+    margin: 0 0.5rem;
+    text-decoration: underline;
+}
+
+.footer-img {
+    max-height: 120px;
+    border: 1px solid #000;
+    padding: 0.25rem;
+    background-color: #fff;
+}
+
+.additional-links {
+    margin-top: 1.5rem;
+    border-top: 1px solid #000;
+    padding-top: 1rem;
+}
+
+.additional-links ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+.footer-images {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.footer-extra-img {
+    max-width: 250px;
+    border: 1px solid #000;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+    
+    .icons {
+        gap: 0.75rem;
+    }
+    
+    .steps {
+        grid-template-columns: 1fr;
+    }
+    
+    .memes-grid {
+        grid-template-columns: 1fr;
+    }
+}
