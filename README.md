@@ -1,6 +1,6 @@
 # Doll Face Website
 
-A replica of the Doll Face cryptocurrency website with a vintage/paper style design.
+An exact replica of the Doll Face cryptocurrency website with authentic vintage/paper style design matching the original site (https://dollface-cto.fun/).
 
 ## Features
 - Responsive design
